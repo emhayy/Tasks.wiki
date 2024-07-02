@@ -43,7 +43,8 @@ Plugins are programs or applications which add features and make your design pro
 
 1. In the Figma toolbar, click **Resources** > **Plugins**.
 
-2. Click on a chosen plugin. The plugin starts.
+2. Click on a chosen plugin. <br>
+The plugin starts.
 
 
    > :memo: **Note:** Plugins update automatically. To avoid any compatibility problems, make sure your Figma is up-to-date.
