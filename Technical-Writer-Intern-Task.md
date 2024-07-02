@@ -5,10 +5,11 @@
 - [What is Figma?](#what-is-figma)
 - [What are Plugins in Figma?](#what-are-plugins-in-figma)
 - [Installing a Plugin](#installing-a-plugin)
-- [Running a Plugin](#running-a-plugin)
+- [Running an Installed Plugin](#running-an-installed-plugin)
 - [Conclusion](#conclusion)
 
 ## What is Figma?
+
 Figma is a tool for designing user interfaces and creating prototypes for websites and mobile apps. It allows multiple users to work on a project at the same time. You can use Figma:
 - in a browser
 - in the desktop app for Windows or macOS.
@@ -21,6 +22,8 @@ Plugins are programs or applications which add features and make your design pro
 - automate repetitive tasks.
 
 ## Installing a Plugin
+
+Install a plugin in Figma to add new features.
 
 > **Before you begin:** Log into your Figma account and open a design file.
 
@@ -36,14 +39,16 @@ Plugins are programs or applications which add features and make your design pro
 4. To install, click **Run**. The plugin starts and is added to your Figma account.
 
 
-## Running a Plugin
+## Running an Installed Plugin
+
+Run an installed plugin in Figma to access and use its features for your design work.
 
 > **Before you begin:** Log into your Figma account and open a design file.
 
 
 1. In the Figma toolbar, click **Resources** > **Plugins**.
 
-2. Click on the chosen plugin. The plugin starts.
+2. Click on the installed plugin. The plugin starts.
 
 
    > :memo: **Note:** Plugins update automatically. To avoid any compatibility problems, make sure your Figma version is up-to-date.
