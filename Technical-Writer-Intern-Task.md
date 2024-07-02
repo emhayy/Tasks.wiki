@@ -4,7 +4,7 @@
 ## Table of Contents
 - [What is Figma?](#what-is-figma)
 - [What are Plugins in Figma?](#what-are-plugins-in-figma)
-- [Installing a Plugin in Figma](#installing-a-plugin)
+- [Installing a Plugin](#installing-a-plugin)
 - [Running a Plugin](#running-a-plugin)
 - [Conclusion](#conclusion)
 
