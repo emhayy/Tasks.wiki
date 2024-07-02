@@ -27,7 +27,7 @@ Plugins are programs or applications which add features and make your design pro
 1. In the Figma toolbar, click **Resources** > **Plugins**.
 
 ![Where to find a plugin](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Plugin.gif) <br>
-*Where to find a plugin*
+*Where to find plugins in Figma*
 
 2. To find the plugin you want to use, type its name or related keywords in the search bar.
 
