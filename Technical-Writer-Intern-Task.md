@@ -36,7 +36,9 @@ Install a plugin in Figma to add new features.
 
 3. Click on the chosen plugin. Its description and the **Run** button appear.
 
-4. To install, click **Run**. The plugin starts and is added to your Figma account.
+4. To install, click **Run**. The plugin's window appears.
+
+The plugin starts and is added to your Figma account.
 
 
 ## Running an Installed Plugin
@@ -48,7 +50,7 @@ Run an installed plugin in Figma to access and use its features for your design 
 
 1. In the Figma toolbar, click **Resources** > **Plugins**.
 
-2. Click on the installed plugin. The plugin starts.
+2. Click on the installed plugin. Its window appears.
 
 
    > :memo: **Note:** Plugins update automatically. To avoid any compatibility problems, make sure your Figma version is up-to-date.
