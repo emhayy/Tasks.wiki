@@ -26,14 +26,14 @@ Plugins are programs or applications which add features and make your design pro
 
 1. In the Figma toolbar, click **Resources** > **Plugins**.
 
-![Where to find a plugin](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Plugin.gif)
+![Where to find a plugin](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Plugin.gif) <br>
 *Where to find a plugin*
 
 2. To find the plugin you want to use, type its name or related keywords in the search bar.
 
 3. Click on the chosen plugin. Its description and the **Run** button appear.
 
-4. To install, click **Run**. The plugin starts and is added to your Figma account.
+4. To install, click **Run**. <br>The plugin starts and is added to your Figma account.
 
 
 ## Running a Plugin
@@ -43,7 +43,7 @@ Plugins are programs or applications which add features and make your design pro
 
 1. In the the Figma toolbar, click **Resources** > **Plugins**.
 
-2. Click on the installed plugin on the list. The plugin starts.
+2. Click on a chosen plugin from the list. The plugin starts.
 
 
    > :memo: **Note:** Plugins update automatically. To avoid any compatibility problems, make sure your Figma is up-to-date.
