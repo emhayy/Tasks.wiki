@@ -46,7 +46,7 @@ Plugins are programs or applications which add features and make your design pro
 2. Click on the chosen plugin. The plugin starts.
 
 
-   > :memo: **Note:** Plugins update automatically. To avoid any compatibility problems, make sure your Figma is up-to-date.
+   > :memo: **Note:** Plugins update automatically. To avoid any compatibility problems, make sure your Figma version is up-to-date.
 
 
 ## Conclusion
