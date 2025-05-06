@@ -1,6 +1,3 @@
-
-# Figma Plugin Installation Guide
-
 ## Table of Contents
 - [What is Figma?](#what-is-figma)
 - [What are Plugins in Figma?](#what-are-plugins-in-figma)
