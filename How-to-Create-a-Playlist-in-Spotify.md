@@ -1,15 +1,22 @@
-## Create a Playlist in Spotify
+## Create a Playlist in Spotify (Desktop App)
 
-> :memo: **Note:** These steps apply to the desktop app version of Spotify. 
+### Overview
+This guide explains how to create a new playlist using the Spotify desktop app. Playlists allow you to organize your favorite songs, group tracks by mood or genre, and share collections with others.
 
-> **Before you begin:** Make sure you're logged in to your Spotify account.
+### Prerequisites
+- You must have the Spotify desktop app installed.
+- You must be logged in to your Spotify account.
 
-1. In the top-left corner, click ![image](https://github.com/user-attachments/assets/8abfe4f2-b786-4224-96cd-aa4aec917a6f) **Create**.  
-2. Select **Playlist**.  
-3. Click on the playlist name.  
-4. Edit the name, description, or image as needed.  
+### Steps
+
+1. In the top-left corner, click ![image](https://github.com/user-attachments/assets/8abfe4f2-b786-4224-96cd-aa4aec917a6f) **Create**.
+2. Select **Playlist**.
+3. Click on the playlist name.
+4. Edit the name, description, or image as needed.
 5. Click **Save**.
 
-Your playlist is now ready!
+### Result
+A new playlist will appear in your library, with your custom name and image.
 
-Need more help? Check out [Spotify’s official guide](https://support.spotify.com/uk/article/create-playlists/).
+### Need Help?
+Refer to [Spotify’s official guide](https://support.spotify.com/uk/article/create-playlists/).
