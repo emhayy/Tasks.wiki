@@ -9,14 +9,14 @@
 
 Figma is a tool for designing user interfaces and creating prototypes for websites and mobile apps. It allows multiple users to work on a project at the same time. You can use Figma:
 - in a browser
-- in the desktop application for Windows or macOS.
+- in the desktop application for Windows or macOS
 
 ## What are Plugins in Figma?
 
 Plugins are programs or applications which add features and make your design process in Figma easier. They can help you:
 - work faster
 - improve your designs
-- automate repetitive tasks.
+- automate repetitive tasks
 
 ## Install a Plugin
 
