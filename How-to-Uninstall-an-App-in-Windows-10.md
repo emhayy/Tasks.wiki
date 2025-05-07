@@ -1,7 +1,7 @@
 
 ## Uninstallation of an App in Windows 10
 
-To uninstall an App in Windows 10, follow these steps:
+To uninstall an app in Windows 10, follow these steps:
 
 1. Go to **Start** ![image](https://github.com/user-attachments/assets/6c7f9713-8483-4d87-b8f5-ced204362e08) > **Settings** ![image](https://github.com/user-attachments/assets/4c2827f9-6303-4252-9198-e929071e4234) > **Apps** > **Apps & features**.
 2. From the list, select the app you want to uninstall.
