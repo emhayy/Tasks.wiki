@@ -2,7 +2,7 @@
 - [What is Figma?](#what-is-figma)
 - [What are Plugins in Figma?](#what-are-plugins-in-figma)
 - [Run a plugin from Figma Design](#run-a-plugin-from-figma-design)
-- [Conclusion](#conclusion)
+- [FAQ](#FAQ)
 
 ## What is Figma?
 
@@ -34,7 +34,7 @@ Run a plugin in Figma to improve your designs and simplify your work.
 
 3. Click on the chosen plugin, then choose **Run**.
 
-The plugin is running. You can now use its features directly within your Figma projects.
+The plugin is running. You can now use it in your design file.
 
 
 ## FAQ
