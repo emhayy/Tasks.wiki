@@ -11,7 +11,7 @@ This guide explains how to create a new playlist using the Spotify desktop app. 
 
 1. In the top-left corner, click ![image](https://github.com/user-attachments/assets/8abfe4f2-b786-4224-96cd-aa4aec917a6f) **Create**.
 2. Select **Playlist**.
-3. Click on the playlist name.
+3. Click the default playlist name.
 4. Edit the name, description, or image as needed.
 5. Click **Save**.
 
