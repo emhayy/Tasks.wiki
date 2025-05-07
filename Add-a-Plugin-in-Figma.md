@@ -35,20 +35,6 @@ Run a plugin in Figma to use its features for your design work.
 
 4. To install, click **Run**. The plugin's window appears.
 
-The plugin is now installed and ready to use in your Figma account.
-
-
-## Run an Installed Plugin
-
-
-
-> **Before you begin:** Log into your Figma account and open a design file.
-
-
-1. In the Figma toolbar, click **Actions** ![image](https://github.com/user-attachments/assets/0398ad1b-6c48-48fa-adff-69f1f8036aa9) > **Plugins & widgets**.
-
-2. Click on the installed plugin. Its window appears.
-
 The plugin is running. You can now use its features directly within your Figma projects.
 
    > :memo: **Note:** Plugins update automatically. To avoid any compatibility problems, make sure your Figma version is up-to-date.
