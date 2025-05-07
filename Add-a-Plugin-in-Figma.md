@@ -28,7 +28,7 @@ Run a plugin in Figma to use its features for your design work.
 ![Where to find plugins in Figma](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif) <br>
 *Where to find plugins in Figma*
 
-2. To find the plugin you want to use, type its name or related keywords in the search bar.
+2. To find the plugin you want to use, select it from the list or type its name in the search bar.
 
 3. Click on the chosen plugin. Its description and the **Run** button appear.
 
