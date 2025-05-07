@@ -16,7 +16,7 @@ This guide explains how to create a new playlist using the Spotify desktop app. 
 5. Click **Save**.
 
 ### Result
-A new playlist will appear in your library, with your custom name and image.
+A new playlist will appear in your library, with your custom name, description, and image.
 
 ### Need Help?
 Refer to [Spotify’s official guide](https://support.spotify.com/uk/article/create-playlists/).
