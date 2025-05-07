@@ -19,4 +19,5 @@ You must have the Spotify desktop app installed and be logged into your Spotify 
 A new playlist will appear in your library, with your custom name, description, and image.
 
 ### References
-- [Spotify official guide: Create playlists](https://support.spotify.com/uk/article/create-playlists/)
+For more detailed information on creating playlists, refer to the [Spotify official guide: Create playlists](https://support.spotify.com/uk/article/create-playlists/).
+
