@@ -13,9 +13,9 @@ Figma is a tool for designing user interfaces and creating prototypes for websit
 ## What are Plugins in Figma?
 
 Plugins are extensions that add new functionality to Figma. They can help you:
-- speed up your workflow
 - improve the quality of your designs
 - automate repetitive tasks
+- speed up your workflow
 
 ## Run a plugin from Figma Design
 
@@ -30,9 +30,9 @@ Run a plugin in Figma to improve your designs and simplify your work.
 ![Where to find plugins in Figma](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif) <br>
 *Where to find plugins in Figma*
 
-2. To find the plugin you want to use, select it from the list or type its name in the search bar.
+2. Find the plugin you want to use on the list or type its name in the search bar, then select it.
 
-3. Click on the chosen plugin, then choose **Run**.
+3. Click **Run**.
 
 The plugin is running. You can now use it in your design file.
 
