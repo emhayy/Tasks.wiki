@@ -39,11 +39,6 @@ The plugin is running. You can now use it in your design file.
 
 ## FAQ
 
-### What are plugins in Figma?
-
-Plugins are extensions that add new functionality to Figma. They help automate tasks, improve workflow efficiency, and provide tools that are not built into Figma by default.
-
----
 
 ### Do plugins work in both the browser and desktop versions of Figma?
 
