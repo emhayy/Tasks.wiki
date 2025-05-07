@@ -26,9 +26,6 @@ Run a plugin in Figma to use its features for your design work.
 
 1. In the Figma toolbar, click **Actions** ![image](https://github.com/user-attachments/assets/0f6864d3-ea34-4aed-ab8f-5bcdcca062a0) > **Plugins & widgets**.
 
-![Where to find plugins in Figma](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Plugin.gif) <br>
-*Where to find plugins in Figma*
-
 ![Where to find plugins in Figma](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif) <br>
 *Where to find plugins in Figma*
 
