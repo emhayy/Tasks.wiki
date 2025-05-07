@@ -54,6 +54,6 @@ No, plugins require an active internet connection to run, even if you’re using
 
 #### Where can I find more information about using plugins in Figma?
 
-You can visit the [Figma Help Center][(https://help.figma.com/hc/en-us/articles/360042532714-Use-plugins-in-files)] for more detailed information.
+You can visit the [Figma Help Center](https://help.figma.com/hc/en-us/articles/360042532714-Use-plugins-in-files) for more detailed information.
 
 
