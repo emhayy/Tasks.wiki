@@ -36,23 +36,24 @@ Run a plugin in Figma to improve your designs and simplify your workflow.
 
 The plugin is running. You can now use it in your design file.
 
+---
 
 ## FAQ
 
 
-#### Do plugins work in both the browser and desktop versions of Figma?
+### Do plugins work in both the browser and desktop versions of Figma?
 
 Yes, most plugins work in both versions; however, some functionality may be limited or behave slightly differently depending on the platform. Always check the plugin's documentation for compatibility notes.
 
 ---
 
-#### Can I use plugins without an internet connection?
+### Can I use plugins without an internet connection?
 
 No, plugins require an active internet connection to run, even if you’re using the desktop app. This is because they execute in the cloud and need access to external resources.
 
 ---
 
-#### Where can I find more information about using plugins in Figma?
+### Where can I find more information about using plugins in Figma?
 
 You can visit the [Figma Help Center](https://help.figma.com/hc/en-us/articles/360042532714-Use-plugins-in-files) for more detailed information.
 
