@@ -21,7 +21,7 @@ Plugins are extensions that add new functionality to Figma. They can help you:
 
 Run a plugin in Figma to improve your designs and simplify your work.
 
-> **Note:** The following steps apply only to the browser version of Figma.
+> :memo: **Note:** The following steps apply only to the browser version of Figma.
 
 > **Before you begin:** You must be logged in to your Figma account and have the design file open.
 
