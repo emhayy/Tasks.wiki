@@ -30,26 +30,25 @@ Run a plugin in Figma to improve your designs and simplify your workflow.
 ![Where to find plugins in Figma](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif) <br>
 *Where to find plugins in Figma*
 
-2. To find the plugin you want to use browse the list or use the search bar, then select it.
+2. To find the plugin you want to use browse the list or use the search bar, then click it.
 
 3. Click **Run**.
 
 The plugin is running. You can now use it in your design file.
 
----
 
 ## FAQ
 
 
 ### Do plugins work in both the browser and desktop versions of Figma?
 
-Yes, most plugins work in both versions; however, some functionality may be limited or behave slightly differently depending on the platform. Always check the plugin's documentation for compatibility notes.
+Yes, most plugins work in both versions; however, some functionality may be limited or behave slightly differently depending on the platform.
 
 ---
 
 ### Can I use plugins without an internet connection?
 
-No, plugins require an active internet connection to run, even if you’re using the desktop app. This is because they execute in the cloud and need access to external resources.
+Yes, but only some of them. You can only run plugins that were previously opened and do not rely on browser-based APIs. You will not be able to install new plugins or run those that require external browser APIs.
 
 ---
 
