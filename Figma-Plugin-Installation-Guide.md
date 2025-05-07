@@ -24,7 +24,7 @@ Install a plugin in Figma to add new features.
 
 > **Before you begin:** Log into your Figma account and open a design file.
 
-1. In the Figma toolbar, click **Resources**![image](https://github.com/user-attachments/assets/0f6864d3-ea34-4aed-ab8f-5bcdcca062a0) > **Plugins**.
+1. In the Figma toolbar, click **Resources** ![image](https://github.com/user-attachments/assets/0f6864d3-ea34-4aed-ab8f-5bcdcca062a0) > **Plugins**.
 
 ![Where to find plugins in Figma](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Plugin.gif) <br>
 *Where to find plugins in Figma*
@@ -45,7 +45,7 @@ Run an installed plugin in Figma to access and use its features for your design 
 > **Before you begin:** Log into your Figma account and open a design file.
 
 
-1. In the Figma toolbar, click **Resources**![image](https://github.com/user-attachments/assets/0398ad1b-6c48-48fa-adff-69f1f8036aa9) > **Plugins**.
+1. In the Figma toolbar, click **Resources** ![image](https://github.com/user-attachments/assets/0398ad1b-6c48-48fa-adff-69f1f8036aa9) > **Plugins**.
 
 2. Click on the installed plugin. Its window appears.
 
