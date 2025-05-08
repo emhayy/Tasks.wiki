@@ -29,8 +29,7 @@ You must be logged in to your Figma account, have a design file open, and use th
 
 ### Steps  
 
-1. In the toolbar, select **Actions** ![Actions icon](https://github.com/user-attachments/assets/0f6864d3-ea34-4aed-ab8f-5bcdcca062a0) **> Plugins & widgets**.
-   *Alt text: Image showing the location of the "Actions" icon in the Figma toolbar.* > **Plugins & widgets**.  
+1. In the toolbar, select **Actions** ![Actions icon showing how to open the Actions menu in Figma](https://github.com/user-attachments/assets/0f6864d3-ea34-4aed-ab8f-5bcdcca062a0) > **Plugins & widgets**.
 
    ![Animated GIF showing how to open Plugins & widgets tab in Figma’s toolbar](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif)  
 *Animated GIF showing how to open Plugins & widgets tab in Figma’s toolbar*
