@@ -19,10 +19,6 @@ Plugins are extensions that add new functionality to Figma. They can help you:
 
 For example, the Color Blind plugin shows how your design appears to people with different types of color blindness. It helps you check if your design is accessible to all users.
 
-## Run a Plugin in Figma
-
-Run a plugin in Figma to improve your designs and simplify your workflow.
-
 ## Run a Plugin in Figma (Browser Version)
 
 ### Overview  
