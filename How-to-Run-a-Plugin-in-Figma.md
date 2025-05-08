@@ -44,7 +44,6 @@ You must be logged in to your Figma account, have a design file open, and use th
 ### Result  
 The plugin is now running and ready to use in your design file.
 
----
 
 ## FAQ
 
