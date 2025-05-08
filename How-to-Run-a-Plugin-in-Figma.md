@@ -31,8 +31,8 @@ You must be logged in to your Figma account, have a design file open, and use th
 
 1. In the toolbar, select **Actions** ![Actions icon](https://github.com/user-attachments/assets/0f6864d3-ea34-4aed-ab8f-5bcdcca062a0) > **Plugins & widgets**.  
 
-   ![Animated GIF showing how to open Plugins & widgets menu in Figma’s toolbar](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif)  
-*Animated GIF showing how to open Plugins & widgets menu in Figma’s toolbar*
+   ![Animated GIF showing how to open Plugins & widgets tab in Figma’s toolbar](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif)  
+*Animated GIF showing how to open Plugins & widgets tab in Figma’s toolbar*
 
 2. Search for the plugin on the list, or type its name in the search bar.  
 3. Select the plugin, then select **Run**.
