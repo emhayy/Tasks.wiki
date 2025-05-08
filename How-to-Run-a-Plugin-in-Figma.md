@@ -23,38 +23,47 @@ For example, the Color Blind plugin shows how your design appears to people with
 
 Run a plugin in Figma to improve your designs and simplify your workflow.
 
-> :memo: **Note:** The following steps apply only to the browser version of Figma.
+## Run a Plugin in Figma (Browser Version)
 
-> **Before you begin:** You must be logged in to your Figma account and have the design file open.
+### Overview  
+This guide explains how to run a plugin in the browser version of Figma to improve your designs and simplify your workflow.
 
-1. In the toolbar, select **Actions** ![Actions icon](https://github.com/user-attachments/assets/0f6864d3-ea34-4aed-ab8f-5bcdcca062a0) > **Plugins & widgets**.
+### Prerequisites  
+You must be logged in to your Figma account, have a design file open, and use the **browser version** of Figma.
 
-![Where to find plugins in Figma](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif) <br>
-*Where to find plugins in Figma*
+### Steps  
 
-2. Search for the plugin on the list, or type its name in the search bar.
+1. In the toolbar, select **Actions** ![Actions icon](https://github.com/user-attachments/assets/0f6864d3-ea34-4aed-ab8f-5bcdcca062a0) > **Plugins & widgets**.  
+
+   ![Where to find plugins in Figma](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif)  
+   *Where to find plugins in Figma*
+
+2. Search for the plugin on the list, or type its name in the search bar.  
 3. Select the plugin, then select **Run**.
 
+### Result  
 The plugin is now running and ready to use in your design file.
 
+---
 
 ## FAQ
 
-
-### Do plugins work in both the browser and desktop versions of Figma?
+<details>
+<summary><strong>Do plugins work in both the browser and desktop versions of Figma?</strong></summary>
 
 Yes, most plugins work in both versions; however, some functionality may be limited or behave slightly differently depending on the platform.
+</details>
 
----
-
-### Can I use plugins without an internet connection?
+<details>
+<summary><strong>Can I use plugins without an internet connection?</strong></summary>
 
 Yes, but only some of them. You can only run plugins that were previously opened and do not rely on browser-based APIs. You will not be able to install new plugins or run those that require external browser APIs.
+</details>
 
----
-
-### Where can I find more information about using plugins in Figma?
+<details>
+<summary><strong>Where can I find more information about using plugins in Figma?</strong></summary>
 
 You can visit the [Figma Help Center](https://help.figma.com/hc/en-us/articles/360042532714-Use-plugins-in-files) for more detailed information.
+</details>
 
 
