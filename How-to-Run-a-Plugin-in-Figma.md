@@ -52,7 +52,7 @@ Yes, most plugins work in both versions; however, some functionality may be limi
 <details>
 <summary><strong>Can I use plugins without an internet connection?</strong></summary>
 
-Yes, but only some of them. You can only run plugins that were previously opened and do not rely on browser-based APIs. You will not be able to install new plugins or run those that require external browser APIs.
+Yes, but only certain plugins. You can only run plugins that were previously opened and don’t rely on browser-based APIs. New plugins cannot be installed, nor can those that require external browser APIs.
 </details>
 
 <details>
