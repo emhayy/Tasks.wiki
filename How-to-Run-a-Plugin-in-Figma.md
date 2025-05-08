@@ -6,7 +6,7 @@
 
 ## What is Figma?
 
-Figma is a tool for designing user interfaces and creating prototypes for websites and mobile apps. It allows multiple users to work on a project at the same time. You can use Figma:
+Figma is a design tool for creating user interfaces, prototypes, and design systems. It allows multiple users to work on a project at the same time. You can use Figma:
 - in a web browser
 - in the desktop app
 
