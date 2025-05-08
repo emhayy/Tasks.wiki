@@ -25,7 +25,7 @@ For example, the *Color Blind* plugin shows how your design appears to people wi
 This guide shows how to run a plugin in the browser version of Figma to improve your designs and simplify your workflow.
 
 ### Prerequisites  
-You must be logged in to your Figma account, have a design file open, and use the **browser version** of Figma.
+You must be logged in to your Figma account in the browser and have a design file open.
 
 ### Steps  
 
