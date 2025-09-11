@@ -32,7 +32,7 @@ This guide shows how to run a plugin in the browser version of Figma to improve 
    ![Animated GIF showing how to open Plugins & widgets tab in Figma’s toolbar](https://github.com/emhayy/Technical-Writer-Intern-Task/blob/main/Where%20to%20find%20a%20plugin%20in%20Figma.gif)  
 *Animated GIF showing how to open Plugins & widgets tab in Figma’s toolbar*
 
-2. Search for the plugin on the list, or type its name in the search bar.  
+2. Search for the plugin on the list or type its name in the search bar.  
 3. Select the plugin, then click **Run**.
 
 ### Result  
